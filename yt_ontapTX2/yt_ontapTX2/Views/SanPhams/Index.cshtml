@@ -1,0 +1,68 @@
+﻿@model IEnumerable<yt_ontapTX2.Models.SanPham>
+
+@{
+    ViewBag.Title = "Danh sách sản phẩm";
+}
+<h2>Danh sách sản phẩm</h2>
+@using (Html.BeginForm("Index", "SanPhams", FormMethod.Get))
+{
+    <div class="input-group mb-3">
+        <input type="number" min="0" step="any" placeholder="Nhập giá tối thiểu" class="form-control" name="searchString" value="@Request["searchString"]" />
+        <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+    </div>
+    @Html.ValidationMessage("searchString", new { @class = "text-danger" })
+}
+
+<p>
+    @Html.ActionLink("Thêm mới", "Create")
+    | @Html.ActionLink("Thống kê sản phẩm theo hãng", "ThongKeTheoHang")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            Hãng sản xuất
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.TenSP)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.SoLuong)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.DonGia)
+        </th>
+        <th>
+            Hình ảnh
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.HangSanXuat.TenHang)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.TenSP)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.SoLuong)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.DonGia)
+        </td>
+        <td>
+            @{ 
+                var path = "~/Content/images/" + item.HinhAnh;
+            }
+            <img src="@Url.Content(path)" class="img-thumbnail" width="120" alt="@item.TenSP" />
+        </td>
+        <td>
+            @Html.ActionLink("Sửa", "Edit", new { id = item.MaSP }) |
+            @Html.ActionLink("Chi tiết", "Details", new { id = item.MaSP }) |
+            @Html.ActionLink("Xóa", "Delete", new { id = item.MaSP })
+        </td>
+    </tr>
+}
+
+</table>

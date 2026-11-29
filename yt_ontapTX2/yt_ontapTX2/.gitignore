@@ -1,0 +1,8 @@
+.vs/
+**/.vs/
+*.user
+*.suo
+packages/
+**/packages/
+**/bin/
+**/obj/

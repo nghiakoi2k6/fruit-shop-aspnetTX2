@@ -1,0 +1,27 @@
+﻿@model IEnumerable<yt_ontapTX2.Models.HangSanXuat>
+
+@{
+    ViewBag.Title = "Thống kê sản phẩm theo hãng";
+}
+
+<h2>Số lượng sản phẩm theo hãng sản xuất</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Tên hãng sản xuất</th>
+            <th>Số lượng sản phẩm</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var hang in Model)
+        {
+            <tr>
+                <td>@hang.TenHang</td>
+                <td>@hang.SanPhams.Count</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p>@Html.ActionLink("Quay lại danh sách sản phẩm", "Index")</p>
