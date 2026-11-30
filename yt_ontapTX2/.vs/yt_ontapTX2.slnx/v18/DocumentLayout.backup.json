@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontaptx2\\controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|solutionrelative:yt_ontaptx2\\controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontaptx2\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|solutionrelative:yt_ontaptx2\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontaptx2\\views\\sanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|solutionrelative:yt_ontaptx2\\views\\sanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontaptx2\\views\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|solutionrelative:yt_ontaptx2\\views\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontaptx2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|solutionrelative:yt_ontaptx2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontaptx2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|solutionrelative:yt_ontaptx2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontaptx2\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|solutionrelative:yt_ontaptx2\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontaptx2\\controllers\\hangsanxuatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9127824F-A094-465E-8487-256F5A247869}|yt_ontapTX2\\yt_ontapTX2.csproj|solutionrelative:yt_ontaptx2\\controllers\\hangsanxuatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Views\\SanPhams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "yt_ontapTX2\\Views\\SanPhams\\Delete.cshtml",
+              "ToolTip": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Views\\SanPhams\\Delete.cshtml",
+              "RelativeToolTip": "yt_ontapTX2\\Views\\SanPhams\\Delete.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T11:41:02.22Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Views\\SanPhams\\Create.cshtml",
+              "RelativeDocumentMoniker": "yt_ontapTX2\\Views\\SanPhams\\Create.cshtml",
+              "ToolTip": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Views\\SanPhams\\Create.cshtml",
+              "RelativeToolTip": "yt_ontapTX2\\Views\\SanPhams\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T09:37:41.133Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "yt_ontapTX2\\Models\\SanPham.cs",
+              "ToolTip": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Models\\SanPham.cs",
+              "RelativeToolTip": "yt_ontapTX2\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T08:53:38.272Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Views\\SanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "yt_ontapTX2\\Views\\SanPhams\\Index.cshtml",
+              "ToolTip": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Views\\SanPhams\\Index.cshtml",
+              "RelativeToolTip": "yt_ontapTX2\\Views\\SanPhams\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T08:46:27.111Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "yt_ontapTX2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "yt_ontapTX2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T08:30:13.149Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "yt_ontapTX2\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "yt_ontapTX2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T08:29:41.576Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SanPhamsController.cs",
+              "DocumentMoniker": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Controllers\\SanPhamsController.cs",
+              "RelativeDocumentMoniker": "yt_ontapTX2\\Controllers\\SanPhamsController.cs",
+              "ToolTip": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Controllers\\SanPhamsController.cs",
+              "RelativeToolTip": "yt_ontapTX2\\Controllers\\SanPhamsController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwIYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T08:29:08.566Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HangSanXuatsController.cs",
+              "DocumentMoniker": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Controllers\\HangSanXuatsController.cs",
+              "RelativeDocumentMoniker": "yt_ontapTX2\\Controllers\\HangSanXuatsController.cs",
+              "ToolTip": "D:\\01_Dev\\Projects\\ASP.NET\\TX2\\yt_ontapTX2\\yt_ontapTX2\\Controllers\\HangSanXuatsController.cs",
+              "RelativeToolTip": "yt_ontapTX2\\Controllers\\HangSanXuatsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T08:28:07.157Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
